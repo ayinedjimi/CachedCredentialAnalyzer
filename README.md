@@ -361,6 +361,10 @@ Dernier Logon: 2025-10-15 03:22:00
 - --
 
 
+# 🚀 Méthode 1: PsExec
+
+# 🚀 Méthode 2: Tâche planifiée SYSTEM
+
 ## Limitations
 
 ### Scope
@@ -387,10 +391,6 @@ Valeurs possibles : 0 (désactivé) à 50
 
 - --
 
-
-# 🚀 Méthode 1: PsExec
-
-# 🚀 Méthode 2: Tâche planifiée SYSTEM
 
 ## 🔧 Dépannage
 
@@ -662,6 +662,14 @@ Usage libre pour analyse forensics légitime.
 
 **CachedCredentialAnalyzer - Timeline Forensics Sans Cracking**
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 ---
 
