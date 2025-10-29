@@ -275,6 +275,10 @@ FileTimeToSystemTime(&ft, &st);
 - --
 
 
+# 🚀 Méthode 1: PsExec
+
+# 🚀 Méthode 2: Tâche planifiée SYSTEM
+
 ## Logging
 
 **Fichier** : `CachedCredentialAnalyzer.log` (même répertoire)
@@ -297,10 +301,6 @@ FileTimeToSystemTime(&ft, &st);
 
 - --
 
-
-# 🚀 Méthode 1: PsExec
-
-# 🚀 Méthode 2: Tâche planifiée SYSTEM
 
 ## Format CSV Export
 
@@ -662,6 +662,14 @@ Usage libre pour analyse forensics légitime.
 
 **CachedCredentialAnalyzer - Timeline Forensics Sans Cracking**
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
